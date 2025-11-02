@@ -62,6 +62,3 @@ select
 from covid_data
 limit 25;
 
-# All records are stored in their respective views 
-
-SHOW FULL TABLES IN covid_19 WHERE TABLE_TYPE = 'VIEW';
